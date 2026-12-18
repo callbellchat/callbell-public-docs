@@ -179,6 +179,69 @@ This is only available for accounts using the official **WhatsApp Business API**
 
 <RequestTabs endpoint='messages_api' request="post_messages_video"/>
 
+## Send Interactive Messages
+
+You can send three kinds of interactive WhatsApp messages: quick-reply buttons (`buttons`), a URL button (`cta_url`) and a media carousel (`carousel`).
+
+:::info
+Interactive messages are only available on **WhatsApp Cloud API** channels. Set `channel_uuid` to a Cloud API channel, otherwise the request is rejected with `400 Bad Request`.
+:::
+
+:::caution
+Interactive messages are regular messages, not templates, so WhatsApp only delivers them within 24 hours of the contact's last message. They cannot be combined with `template_uuid`.
+:::
+
+### Quick-reply Buttons
+
+Set `type` to `buttons` to send a text with up to three buttons that the contact can tap to reply.
+
+| Field               | Type   | Description                                                                                          |
+| :------------------ | :----- | :--------------------------------------------------------------------------------------------------- |
+| `content.text`      | String | Required. The message text, up to 1024 characters.                                                   |
+| `content.buttons`   | Array  | Required. One to three buttons.                                                                      |
+| `buttons[].title`   | String | Required. The button label, up to 20 characters. Titles must be unique within the message.          |
+| `buttons[].id`      | String | Optional. Your own identifier for the button, up to 256 characters, without leading or trailing spaces. Ids must be unique within the message. |
+
+When the contact taps a button, Callbell creates a received message whose text is the button title. Its [message_created](/api/reference/webhooks/message_events/message_created) webhook includes `buttonReply.id` with the `id` of the tapped button, so your integration can tell which button was tapped without matching titles. If you leave out `id`, Callbell generates one, so set your own `id` whenever you need to recognize the button.
+
+<RequestTabs endpoint='messages_api' request="post_messages_buttons"/>
+
+### URL Button
+
+Set `type` to `cta_url` to send a text with one button that opens a web page.
+
+| Field                  | Type   | Description                                                                |
+| :--------------------- | :----- | :------------------------------------------------------------------------- |
+| `content.text`         | String | Required. The message text, up to 1024 characters.                        |
+| `content.button.title` | String | Required. The button label, up to 20 characters.                           |
+| `content.button.url`   | String | Required. The `http` or `https` URL that the button opens.                 |
+| `content.header`       | String | Optional. A text header shown above the message, up to 60 characters.     |
+| `content.footer`       | String | Optional. A text footer shown below the message, up to 60 characters.     |
+
+Tapping a URL button opens the page in the contact's browser and does not send a reply, so no webhook is sent for the tap.
+
+<RequestTabs endpoint='messages_api' request="post_messages_cta_url"/>
+
+### Carousel
+
+Set `type` to `carousel` to send a text followed by cards that the contact can scroll horizontally. Each card has an image or a video, an optional text and its own buttons.
+
+| Field                   | Type   | Description                                                                                                  |
+| :---------------------- | :----- | :----------------------------------------------------------------------------------------------------------- |
+| `content.text`          | String | Required. The text shown above the cards, up to 1024 characters.                                             |
+| `content.cards`         | Array  | Required. Two to ten cards.                                                                                  |
+| `cards[].media.type`    | String | Required. `image` or `video`.                                                                                |
+| `cards[].media.url`     | String | Required. The `http` or `https` URL of the image or video.                                                   |
+| `cards[].text`          | String | Optional. The card text, up to 160 characters and at most two line breaks.                                   |
+| `cards[].buttons`       | Array  | Quick-reply buttons of the card, each with a `title` of up to 20 characters and an optional `id` of up to 256 characters. Button ids must be unique within a card. |
+| `cards[].button`        | Object | A URL button of the card, with a `title` of up to 20 characters and a `url`.                                 |
+
+Each card needs either `buttons` or `button`, not both. Every card of a carousel must use the same kind of button, and when the cards use quick-reply buttons, every card must have the same number of buttons.
+
+When the contact taps a quick-reply button on a card, the [message_created](/api/reference/webhooks/message_events/message_created) webhook includes `buttonReply.id` with the `id` of the tapped button, in the same way as for quick-reply buttons. Use ids that identify both the card and the button, for example `add:SKU-123:1`, because two cards can have buttons with the same title.
+
+<RequestTabs endpoint='messages_api' request="post_messages_carousel"/>
+
 ## Send Template Messages
 
 You can use the API to send an approved [Template](/api/reference/object_types/template) Message.

@@ -1,0 +1,15 @@
+```js
+import axios from 'axios';
+
+const response = await axios.post(
+  'https://api.callbell.eu/v1/messages/send',
+  '{\n    "to": "+31612345678",\n    "from": "whatsapp",\n    "type": "buttons",\n    "channel_uuid": "b3a1c9d2e4f5a6b7c8d9e0f1a2b3c4d5",\n    "content": {\n      "text": "Do you want to add the blue chair to your cart?",\n      "buttons": [\n        {\n          "id": "add:SKU-123:1",\n          "title": "Add to cart"\n        },\n        {\n          "id": "details:SKU-123",\n          "title": "View details"\n        }\n      ]\n    }\n  }',
+  {
+    headers: {
+      'Authorization': 'Bearer test_gshuPaZoeEG6ovbc8M79w0QyM',
+      'Content-Type': 'application/json'
+    }
+  }
+);
+
+```

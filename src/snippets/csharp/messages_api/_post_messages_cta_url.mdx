@@ -1,0 +1,18 @@
+```csharp
+using System.Net.Http;
+using System.Net.Http.Headers;
+
+HttpClient client = new HttpClient();
+
+HttpRequestMessage request = new HttpRequestMessage(HttpMethod.Post, "https://api.callbell.eu/v1/messages/send");
+
+request.Headers.Add("Authorization", "Bearer test_gshuPaZoeEG6ovbc8M79w0QyM");
+
+request.Content = new StringContent("{\n    \"to\": \"+31612345678\",\n    \"from\": \"whatsapp\",\n    \"type\": \"cta_url\",\n    \"channel_uuid\": \"b3a1c9d2e4f5a6b7c8d9e0f1a2b3c4d5\",\n    \"content\": {\n      \"header\": \"Your order is on its way\",\n      \"text\": \"Follow your delivery on our website.\",\n      \"footer\": \"Example Store\",\n      \"button\": {\n        \"title\": \"Track order\",\n        \"url\": \"https://example.com/orders/1234\"\n      }\n    }\n  }");
+request.Content.Headers.ContentType = new MediaTypeHeaderValue("application/json");
+
+HttpResponseMessage response = await client.SendAsync(request);
+response.EnsureSuccessStatusCode();
+string responseBody = await response.Content.ReadAsStringAsync();
+
+```

@@ -1,0 +1,18 @@
+```ruby
+require 'net/http'
+
+uri = URI('https://api.callbell.eu/v1/messages/send')
+req = Net::HTTP::Post.new(uri)
+req.content_type = 'application/json'
+req['Authorization'] = 'Bearer test_gshuPaZoeEG6ovbc8M79w0QyM'
+
+req.body = "{\n    \"to\": \"+31612345678\",\n    \"from\": \"whatsapp\",\n    \"type\": \"cta_url\",\n    \"channel_uuid\": \"b3a1c9d2e4f5a6b7c8d9e0f1a2b3c4d5\",\n    \"content\": {\n      \"header\": \"Your order is on its way\",\n      \"text\": \"Follow your delivery on our website.\",\n      \"footer\": \"Example Store\",\n      \"button\": {\n        \"title\": \"Track order\",\n        \"url\": \"https://example.com/orders/1234\"\n      }\n    }\n  }"
+
+req_options = {
+  use_ssl: uri.scheme == 'https'
+}
+res = Net::HTTP.start(uri.hostname, uri.port, req_options) do |http|
+  http.request(req)
+end
+
+```

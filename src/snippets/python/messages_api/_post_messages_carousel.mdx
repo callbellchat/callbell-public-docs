@@ -1,0 +1,13 @@
+```python
+import requests
+
+headers = {
+    'Authorization': 'Bearer test_gshuPaZoeEG6ovbc8M79w0QyM',
+    'Content-Type': 'application/json',
+}
+
+data = '{\n    "to": "+31612345678",\n    "from": "whatsapp",\n    "type": "carousel",\n    "channel_uuid": "b3a1c9d2e4f5a6b7c8d9e0f1a2b3c4d5",\n    "content": {\n      "text": "Here are our best sellers",\n      "cards": [\n        {\n          "media": {\n            "type": "image",\n            "url": "https://example.com/products/blue-chair.jpg"\n          },\n          "text": "Blue chair\\n49 USD",\n          "buttons": [\n            {\n              "id": "add:SKU-123:1",\n              "title": "Add to cart"\n            },\n            {\n              "id": "details:SKU-123",\n              "title": "View details"\n            }\n          ]\n        },\n        {\n          "media": {\n            "type": "image",\n            "url": "https://example.com/products/oak-table.jpg"\n          },\n          "text": "Oak table\\n199 USD",\n          "buttons": [\n            {\n              "id": "add:SKU-456:1",\n              "title": "Add to cart"\n            },\n            {\n              "id": "details:SKU-456",\n              "title": "View details"\n            }\n          ]\n        }\n      ]\n    }\n  }'
+
+response = requests.post('https://api.callbell.eu/v1/messages/send', headers=headers, data=data)
+
+```
