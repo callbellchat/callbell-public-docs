@@ -6,6 +6,13 @@ sidebar_position: 4
 
 Uma lista de todas as alterações e melhorias que foram introduzidas em nossa API. Use para verificar sempre que novos endpoints forem adicionados ou alterações forem feitas.
 
+## 18 de dezembro de 2026
+
+### ✨ Novidades
+
+- [POST /messages/send](/api/reference/messages_api/post_send_messages) agora pode enviar [mensagens interativas](/api/reference/messages_api/post_send_messages#send-interactive-messages) nos canais do WhatsApp Cloud API: botões de resposta rápida com `type` `buttons`, um botão de URL com `type` `cta_url` e um carrossel de mídia com `type` `carousel`.
+- Quando um contato toca em um botão de resposta rápida, o webhook [message_created](/api/reference/webhooks/message_events/message_created#button-replies) e o objeto [Message](/api/reference/object_types/message) incluem `buttonReply.id`, o `id` que você definiu no botão tocado. As respostas aos botões de resposta rápida dos modelos do WhatsApp também retornam `buttonReply.id`, com o payload configurado no botão do modelo.
+
 ## 18 de novembro de 2026
 
 ### ✨ Novidades

@@ -1,0 +1,50 @@
+```bash
+curl -X POST "https://api.callbell.eu/v1/messages/send" \
+  -H "Authorization: Bearer test_gshuPaZoeEG6ovbc8M79w0QyM" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "to": "+31612345678",
+    "from": "whatsapp",
+    "type": "carousel",
+    "channel_uuid": "b3a1c9d2e4f5a6b7c8d9e0f1a2b3c4d5",
+    "content": {
+      "text": "Here are our best sellers",
+      "cards": [
+        {
+          "media": {
+            "type": "image",
+            "url": "https://example.com/products/blue-chair.jpg"
+          },
+          "text": "Blue chair\n49 USD",
+          "buttons": [
+            {
+              "id": "add:SKU-123:1",
+              "title": "Add to cart"
+            },
+            {
+              "id": "details:SKU-123",
+              "title": "View details"
+            }
+          ]
+        },
+        {
+          "media": {
+            "type": "image",
+            "url": "https://example.com/products/oak-table.jpg"
+          },
+          "text": "Oak table\n199 USD",
+          "buttons": [
+            {
+              "id": "add:SKU-456:1",
+              "title": "Add to cart"
+            },
+            {
+              "id": "details:SKU-456",
+              "title": "View details"
+            }
+          ]
+        }
+      ]
+    }
+  }'
+```

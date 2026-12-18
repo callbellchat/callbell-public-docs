@@ -1,0 +1,15 @@
+```js
+import axios from 'axios';
+
+const response = await axios.post(
+  'https://api.callbell.eu/v1/messages/send',
+  '{\n    "to": "+31612345678",\n    "from": "whatsapp",\n    "type": "cta_url",\n    "channel_uuid": "b3a1c9d2e4f5a6b7c8d9e0f1a2b3c4d5",\n    "content": {\n      "header": "Your order is on its way",\n      "text": "Follow your delivery on our website.",\n      "footer": "Example Store",\n      "button": {\n        "title": "Track order",\n        "url": "https://example.com/orders/1234"\n      }\n    }\n  }',
+  {
+    headers: {
+      'Authorization': 'Bearer test_gshuPaZoeEG6ovbc8M79w0QyM',
+      'Content-Type': 'application/json'
+    }
+  }
+);
+
+```

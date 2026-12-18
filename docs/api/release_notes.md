@@ -6,6 +6,13 @@ sidebar_position: 4
 
 A list of all the changes and enhancements that were introduced in our API. Use it to check whenever new endpoints are added, or changes are made.
 
+## December 18, 2026
+
+### ✨ What's new
+
+- [POST /messages/send](/api/reference/messages_api/post_send_messages) can now send [interactive messages](/api/reference/messages_api/post_send_messages#send-interactive-messages) on WhatsApp Cloud API channels: quick-reply buttons with `type` `buttons`, a URL button with `type` `cta_url`, and a media carousel with `type` `carousel`.
+- When a contact taps a quick-reply button, the [message_created](/api/reference/webhooks/message_events/message_created#button-replies) webhook and the [Message](/api/reference/object_types/message) object include `buttonReply.id`, the `id` that you set on the tapped button. WhatsApp template quick-reply taps also return `buttonReply.id`, with the payload configured on the template button.
+
 ## November 18, 2026
 
 ### ✨ What's new

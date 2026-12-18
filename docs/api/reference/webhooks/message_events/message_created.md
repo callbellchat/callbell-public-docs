@@ -31,6 +31,34 @@ This event will be sent whenever a message gets **created**, for example when _r
 | `messageInteractiveList` | [MessageInteractiveList](/api/reference/object_types/message_interactive_list) | Interactive list message information       |
 | `messageLocation`        | [MessageLocation](/api/reference/object_types/message_location)                | The location associated to the message     |
 | `messageReplyButton`     | [MessageReplyButton](/api/reference/object_types/message_reply_button)         | Reply buttons message information          |
+| `buttonReply`            | Object                                                                         | Present when the contact tapped a quick-reply button. `buttonReply.id` is the `id` of the tapped button. |
+
+### Button Replies
+
+When a contact taps a quick-reply button of a message sent with `type` `buttons` or `carousel` through [POST /messages/send](/api/reference/messages_api/post_send_messages), the received message has the button title as `text` and includes `buttonReply.id`, the `id` that you set on that button. WhatsApp template quick-reply buttons also return `buttonReply.id`, with the payload configured on the template button.
+
+```json title=payload.json
+{
+  "event": "message_created",
+  "payload": {
+    "to": "331122334455",
+    "from": "335544332211",
+    "text": "Add to cart",
+    "status": "received",
+    "channel": "whatsapp",
+    "sender": {
+      "type": "contact",
+      "user": null
+    },
+    "buttonReply": {
+      "id": "add:SKU-123:1"
+    },
+    "createdAt": "2026-12-18T13:49:36Z"
+  }
+}
+```
+
+The `contact` object and the other fields are left out of this example; they are the same as in the full example below.
 
 ### Example Payload
 

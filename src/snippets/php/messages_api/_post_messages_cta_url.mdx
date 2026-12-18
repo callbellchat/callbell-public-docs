@@ -1,0 +1,17 @@
+```php
+<?php
+$ch = curl_init();
+curl_setopt($ch, CURLOPT_URL, 'https://api.callbell.eu/v1/messages/send');
+curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
+curl_setopt($ch, CURLOPT_CUSTOMREQUEST, 'POST');
+curl_setopt($ch, CURLOPT_HTTPHEADER, [
+    'Authorization: Bearer test_gshuPaZoeEG6ovbc8M79w0QyM',
+    'Content-Type: application/json',
+]);
+curl_setopt($ch, CURLOPT_POSTFIELDS, "{\n    \"to\": \"+31612345678\",\n    \"from\": \"whatsapp\",\n    \"type\": \"cta_url\",\n    \"channel_uuid\": \"b3a1c9d2e4f5a6b7c8d9e0f1a2b3c4d5\",\n    \"content\": {\n      \"header\": \"Your order is on its way\",\n      \"text\": \"Follow your delivery on our website.\",\n      \"footer\": \"Example Store\",\n      \"button\": {\n        \"title\": \"Track order\",\n        \"url\": \"https://example.com/orders/1234\"\n      }\n    }\n  }");
+
+$response = curl_exec($ch);
+
+curl_close($ch);
+
+```

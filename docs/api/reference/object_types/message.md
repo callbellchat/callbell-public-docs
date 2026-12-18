@@ -15,6 +15,7 @@ sidebar_position: 3
 | `from`      | string | Sender of the message                                |
 | `to`        | string | Receiver of the message                              |
 | `sender`    | object | Who sent the message, see [Sender Object](#sender-object) |
+| `buttonReply` | object | Present only when the contact replied by tapping a quick-reply button. `buttonReply.id` is the `id` of the tapped button, see [Interactive Messages](/api/reference/messages_api/post_send_messages#send-interactive-messages) |
 
 ### Sender Object
 

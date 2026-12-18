@@ -1,0 +1,20 @@
+```bash
+curl -X POST "https://api.callbell.eu/v1/messages/send" \
+  -H "Authorization: Bearer test_gshuPaZoeEG6ovbc8M79w0QyM" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "to": "+31612345678",
+    "from": "whatsapp",
+    "type": "cta_url",
+    "channel_uuid": "b3a1c9d2e4f5a6b7c8d9e0f1a2b3c4d5",
+    "content": {
+      "header": "Your order is on its way",
+      "text": "Follow your delivery on our website.",
+      "footer": "Example Store",
+      "button": {
+        "title": "Track order",
+        "url": "https://example.com/orders/1234"
+      }
+    }
+  }'
+```
