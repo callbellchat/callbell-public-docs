@@ -10,6 +10,7 @@ Connect **Claude**, **ChatGPT** or another AI assistant to your Callbell account
 - "Which contacts tagged `refund-request` are assigned to the Support team?"
 - "Add an internal note to this contact with a summary of the conversation."
 - "Send our approved `order_update` template to this contact."
+- "Split the unassigned open chats of the Support team among its available agents."
 - "How many chats came in this week, by team? Which agent was slowest to reply?"
 
 ## What the assistant can and can't do
@@ -29,9 +30,9 @@ When you connect, you choose between two levels of access: **Read only** (the de
 | **Conversations** | Read a conversation's messages, including internal notes | ✅ | ✅ |
 | | Add an internal note | ❌ | ✅ |
 | | Move a conversation to another team | ❌ | ✅ |
+| | Assign a conversation to a user, or unassign it | ❌ | ✅ |
 | | Close a conversation | ❌ | ✅ |
 | | Reopen a conversation | ❌ | ❌ |
-| | Assign a conversation to a user, or unassign it | ❌ | ❌ |
 | | Start or stop the bot in a conversation | ❌ | ❌ |
 | | See or change a conversation's funnel stage | ❌ | ❌ |
 | **Messages** | Send a WhatsApp text message within the 24-hour customer service window | ❌ | ✅ |
@@ -43,7 +44,7 @@ When you connect, you choose between two levels of access: **Read only** (the de
 | | Delete a message | ❌ | ❌ |
 | **Analytics** | See conversation volume, response times, closing time and CSAT for a period, by team, channel or agent | ✅ | ✅ |
 | **Account** | See your channels, teams and WhatsApp templates | ✅ | ✅ |
-| | See the members of a team | ❌ | ❌ |
+| | See the members of a team and their availability | ✅ | ✅ |
 | | Create or edit channels, teams or templates | ❌ | ❌ |
 | | Change a user's availability or custom status | ❌ | ❌ |
 

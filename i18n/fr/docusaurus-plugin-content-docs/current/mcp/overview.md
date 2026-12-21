@@ -10,6 +10,7 @@ Connectez **Claude**, **ChatGPT** ou un autre assistant d'IA à votre compte Cal
 - « Quels contacts avec l'étiquette `refund-request` sont assignés à l'équipe Support ? »
 - « Ajoute une note interne à ce contact avec un résumé de la conversation. »
 - « Envoie notre modèle approuvé `order_update` à ce contact. »
+- « Répartis les chats ouverts non assignés de l'équipe Support entre ses agents disponibles. »
 - « Combien de chats sont arrivés cette semaine, par équipe ? Quel agent a été le plus lent à répondre ? »
 
 ## Ce que l'assistant peut et ne peut pas faire
@@ -29,9 +30,9 @@ Au moment de la connexion, vous choisissez entre deux niveaux d'accès : **Lectu
 | **Conversations** | Lire les messages d'une conversation, notes internes comprises | ✅ | ✅ |
 | | Ajouter une note interne | ❌ | ✅ |
 | | Transférer une conversation à une autre équipe | ❌ | ✅ |
+| | Attribuer une conversation à un utilisateur, ou annuler l'attribution | ❌ | ✅ |
 | | Fermer une conversation | ❌ | ✅ |
 | | Rouvrir une conversation | ❌ | ❌ |
-| | Attribuer une conversation à un utilisateur, ou annuler l'attribution | ❌ | ❌ |
 | | Démarrer ou arrêter le bot dans une conversation | ❌ | ❌ |
 | | Voir ou changer l'étape d'une conversation dans l'entonnoir | ❌ | ❌ |
 | **Messages** | Envoyer un message texte WhatsApp dans la fenêtre de service client de 24 heures | ❌ | ✅ |
@@ -43,7 +44,7 @@ Au moment de la connexion, vous choisissez entre deux niveaux d'accès : **Lectu
 | | Supprimer un message | ❌ | ❌ |
 | **Statistiques** | Voir le volume de conversations, les temps de réponse, le temps de clôture et le CSAT d'une période, par équipe, canal ou agent | ✅ | ✅ |
 | **Compte** | Voir vos canaux, vos équipes et vos modèles WhatsApp | ✅ | ✅ |
-| | Voir les membres d'une équipe | ❌ | ❌ |
+| | Voir les membres d'une équipe et leur disponibilité | ✅ | ✅ |
 | | Créer ou modifier des canaux, des équipes ou des modèles | ❌ | ❌ |
 | | Changer la disponibilité ou le statut personnalisé d'un utilisateur | ❌ | ❌ |
 
