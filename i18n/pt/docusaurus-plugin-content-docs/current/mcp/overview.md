@@ -10,6 +10,7 @@ Conecte o **Claude**, o **ChatGPT** ou outro assistente de IA à sua conta Callb
 - "Quais contatos com a etiqueta `refund-request` estão atribuídos à equipe de Suporte?"
 - "Adicione uma nota interna a este contato com um resumo da conversa."
 - "Envie nosso modelo aprovado `order_update` para este contato."
+- "Quantos chats chegaram esta semana, por equipe? Qual agente demorou mais para responder?"
 
 ## O que o assistente pode e não pode fazer
 
@@ -40,6 +41,7 @@ Ao se conectar, você escolhe entre dois níveis de acesso: **Somente leitura** 
 | | Iniciar uma conversa com um número de telefone novo | ❌ | ❌ |
 | | Verificar se uma mensagem foi entregue ou lida | ❌ | ❌ |
 | | Excluir uma mensagem | ❌ | ❌ |
+| **Métricas** | Ver o volume de conversas, os tempos de resposta, o tempo de fechamento e o CSAT de um período, por equipe, canal ou agente | ✅ | ✅ |
 | **Conta** | Ver seus canais, equipes e modelos do WhatsApp | ✅ | ✅ |
 | | Ver os membros de uma equipe | ❌ | ❌ |
 | | Criar ou editar canais, equipes ou modelos | ❌ | ❌ |

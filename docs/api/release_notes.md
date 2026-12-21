@@ -6,6 +6,12 @@ sidebar_position: 4
 
 A list of all the changes and enhancements that were introduced in our API. Use it to check whenever new endpoints are added, or changes are made.
 
+## December 21, 2026
+
+### ✨ What's new
+
+- Added the [Analytics API](/api/reference/analytics_api/introduction), with the same numbers as the dashboard's Analytics tabs. [GET /analytics/conversations](/api/reference/analytics_api/get_analytics_conversations) returns new, active and closed conversations and messages received and sent. [GET /analytics/performance](/api/reference/analytics_api/get_analytics_performance) returns first response time, response time, closing time and CSAT. Both endpoints return totals for a period, an optional time series by day, week or month, and optional totals per team or agent, or per channel for conversations. The Analytics API is available on the Business Plus plan and during the trial.
+
 ## December 18, 2026
 
 ### ✨ What's new

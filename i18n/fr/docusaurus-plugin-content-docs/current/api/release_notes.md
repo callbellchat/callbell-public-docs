@@ -6,6 +6,12 @@ sidebar_position: 4
 
 Une liste de tous les changements et améliorations qui ont été introduits dans notre API. Utilisez-la pour vérifier si de nouveaux points finaux sont ajoutés ou si des modifications sont apportées.
 
+## 21 décembre 2026
+
+### ✨ Nouveautés
+
+- Ajout de l'[Analytics API](/api/reference/analytics_api/introduction), avec les mêmes chiffres que les onglets Statistiques du tableau de bord. [GET /analytics/conversations](/api/reference/analytics_api/get_analytics_conversations) renvoie les conversations nouvelles, actives et fermées et les messages reçus et envoyés. [GET /analytics/performance](/api/reference/analytics_api/get_analytics_performance) renvoie le temps de première réponse, le temps de réponse, le temps de clôture et le CSAT. Les deux endpoints renvoient les totaux d'une période, une série temporelle facultative par jour, semaine ou mois, et des totaux facultatifs par équipe ou par agent, ou par canal pour les conversations. L'Analytics API est disponible avec le plan Business Plus et pendant l'essai.
+
 ## 18 décembre 2026
 
 ### ✨ Nouveautés

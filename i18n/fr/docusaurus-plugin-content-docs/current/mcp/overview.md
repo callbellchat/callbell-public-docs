@@ -10,6 +10,7 @@ Connectez **Claude**, **ChatGPT** ou un autre assistant d'IA à votre compte Cal
 - « Quels contacts avec l'étiquette `refund-request` sont assignés à l'équipe Support ? »
 - « Ajoute une note interne à ce contact avec un résumé de la conversation. »
 - « Envoie notre modèle approuvé `order_update` à ce contact. »
+- « Combien de chats sont arrivés cette semaine, par équipe ? Quel agent a été le plus lent à répondre ? »
 
 ## Ce que l'assistant peut et ne peut pas faire
 
@@ -40,6 +41,7 @@ Au moment de la connexion, vous choisissez entre deux niveaux d'accès : **Lectu
 | | Démarrer une conversation avec un nouveau numéro de téléphone | ❌ | ❌ |
 | | Vérifier si un message a été distribué ou lu | ❌ | ❌ |
 | | Supprimer un message | ❌ | ❌ |
+| **Statistiques** | Voir le volume de conversations, les temps de réponse, le temps de clôture et le CSAT d'une période, par équipe, canal ou agent | ✅ | ✅ |
 | **Compte** | Voir vos canaux, vos équipes et vos modèles WhatsApp | ✅ | ✅ |
 | | Voir les membres d'une équipe | ❌ | ❌ |
 | | Créer ou modifier des canaux, des équipes ou des modèles | ❌ | ❌ |

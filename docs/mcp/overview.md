@@ -10,6 +10,7 @@ Connect **Claude**, **ChatGPT** or another AI assistant to your Callbell account
 - "Which contacts tagged `refund-request` are assigned to the Support team?"
 - "Add an internal note to this contact with a summary of the conversation."
 - "Send our approved `order_update` template to this contact."
+- "How many chats came in this week, by team? Which agent was slowest to reply?"
 
 ## What the assistant can and can't do
 
@@ -40,6 +41,7 @@ When you connect, you choose between two levels of access: **Read only** (the de
 | | Start a conversation with a new phone number | ❌ | ❌ |
 | | Check whether a message was delivered or read | ❌ | ❌ |
 | | Delete a message | ❌ | ❌ |
+| **Analytics** | See conversation volume, response times, closing time and CSAT for a period, by team, channel or agent | ✅ | ✅ |
 | **Account** | See your channels, teams and WhatsApp templates | ✅ | ✅ |
 | | See the members of a team | ❌ | ❌ |
 | | Create or edit channels, teams or templates | ❌ | ❌ |

@@ -96,6 +96,7 @@ Queste sono le azioni che l'assistente può eseguire in Callbell:
 | `list_tags` | Lettura | Elenca i nomi dei tag dell'account. `find_contacts` e `update_contact` accettano solo questi nomi esatti. |
 | `list_custom_fields` | Lettura | Elenca i campi personalizzati dell'account, con il tipo di ogni campo e, per i campi a tendina e a casella di controllo, le opzioni consentite. |
 | `list_templates` | Lettura | Elenca i modelli WhatsApp e il loro stato di approvazione. |
+| `get_analytics` | Lettura | Ottiene le statistiche di un periodo, con gli stessi numeri delle schede Statistiche della dashboard: conversazioni nuove, attive e chiuse, messaggi ricevuti e inviati, tempo di prima risposta, tempo di risposta, tempo di chiusura e CSAT, in totale o per team, canale o agente. Consulta l'[Analytics API](/api/reference/analytics_api/introduction) per le definizioni. |
 | `send_message` | Scrittura | Invia un messaggio WhatsApp a un contatto esistente. Fuori dalla finestra di assistenza clienti di 24 ore si possono inviare solo modelli approvati. |
 | `update_contact` | Scrittura | Rinomina un contatto, aggiunge o rimuove tag, compila campi personalizzati o sposta la conversazione su un altro team. |
 | `add_note` | Scrittura | Aggiunge una nota interna a una conversazione. Le note sono visibili solo al tuo team, mai al contatto. |
