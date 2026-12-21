@@ -10,6 +10,7 @@ Conecta **Claude**, **ChatGPT** u otro asistente de IA a tu cuenta de Callbell y
 - "¿Qué contactos con la etiqueta `refund-request` están asignados al equipo de Soporte?"
 - "Añade una nota interna a este contacto con un resumen de la conversación."
 - "Envía nuestra plantilla aprobada `order_update` a este contacto."
+- "¿Cuántos chats han entrado esta semana, por equipo? ¿Qué agente ha tardado más en responder?"
 
 ## Qué puede y qué no puede hacer el asistente
 
@@ -40,6 +41,7 @@ Al conectarte, eliges entre dos niveles de acceso: **Solo lectura** (por defecto
 | | Iniciar una conversación con un número de teléfono nuevo | ❌ | ❌ |
 | | Comprobar si un mensaje se ha entregado o leído | ❌ | ❌ |
 | | Eliminar un mensaje | ❌ | ❌ |
+| **Métricas** | Ver el volumen de conversaciones, los tiempos de respuesta, el tiempo de cierre y el CSAT de un periodo, por equipo, canal o agente | ✅ | ✅ |
 | **Cuenta** | Ver tus canales, equipos y plantillas de WhatsApp | ✅ | ✅ |
 | | Ver los miembros de un equipo | ❌ | ❌ |
 | | Crear o editar canales, equipos o plantillas | ❌ | ❌ |

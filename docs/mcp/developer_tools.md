@@ -96,6 +96,7 @@ These are the actions the assistant can perform in Callbell:
 | `list_tags` | Read | Lists the labels of the account's tags. `find_contacts` and `update_contact` only accept these exact labels. |
 | `list_custom_fields` | Read | Lists the account's custom fields, with each field's type and, for dropdown and checkbox fields, the allowed options. |
 | `list_templates` | Read | Lists the WhatsApp templates and their approval status. |
+| `get_analytics` | Read | Gets the statistics of a period, the same numbers as the dashboard's Analytics tabs: new, active and closed conversations, messages received and sent, first response time, response time, closing time and CSAT, overall or by team, channel or agent. See the [Analytics API](/api/reference/analytics_api/introduction) for the definitions. |
 | `send_message` | Write | Sends a WhatsApp message to an existing contact. Outside the 24-hour customer service window, only approved templates can be sent. |
 | `update_contact` | Write | Renames a contact, adds or removes tags, fills custom fields or moves the conversation to another team. |
 | `add_note` | Write | Adds an internal note to a conversation. Notes are visible to your team only, never to the contact. |

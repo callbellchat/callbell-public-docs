@@ -10,6 +10,7 @@ Collega **Claude**, **ChatGPT** o un altro assistente di IA al tuo account Callb
 - "Quali contatti con il tag `refund-request` sono assegnati al team Supporto?"
 - "Aggiungi una nota interna a questo contatto con un riepilogo della conversazione."
 - "Invia il nostro modello approvato `order_update` a questo contatto."
+- "Quante chat sono arrivate questa settimana, per team? Quale agente è stato il più lento a rispondere?"
 
 ## Cosa può e non può fare l'assistente
 
@@ -40,6 +41,7 @@ Al momento della connessione, scegli tra due livelli di accesso: **Sola lettura*
 | | Avviare una conversazione con un nuovo numero di telefono | ❌ | ❌ |
 | | Verificare se un messaggio è stato consegnato o letto | ❌ | ❌ |
 | | Eliminare un messaggio | ❌ | ❌ |
+| **Statistiche** | Vedere il volume di conversazioni, i tempi di risposta, il tempo di chiusura e il CSAT di un periodo, per team, canale o agente | ✅ | ✅ |
 | **Account** | Vedere i tuoi canali, team e modelli WhatsApp | ✅ | ✅ |
 | | Vedere i membri di un team | ❌ | ❌ |
 | | Creare o modificare canali, team o modelli | ❌ | ❌ |

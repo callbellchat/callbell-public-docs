@@ -1,0 +1,14 @@
+```python
+import requests
+
+headers = {
+    'Authorization': 'Bearer test_gshuPaZoeEG6ovbc8M79w0QyM',
+    'Content-Type': 'application/json',
+}
+
+response = requests.get(
+    'https://api.callbell.eu/v1/analytics/conversations?from=2026-11-01&to=2026-11-30&timezone=Europe/Rome&granularity=week&group_by=team',
+    headers=headers,
+)
+
+```

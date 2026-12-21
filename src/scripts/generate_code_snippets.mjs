@@ -20,6 +20,7 @@ const languages = [
 ];
 
 const endpoints = [
+  "analytics_api",
   "auth_api",
   "calls_api",
   "contacts_api",

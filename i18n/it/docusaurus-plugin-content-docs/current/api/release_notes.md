@@ -6,6 +6,12 @@ sidebar_position: 4
 
 Un elenco di tutte le modifiche e miglioramenti introdotti nella nostra API. Utilizzalo per controllare se sono stati aggiunti nuovi endpoint o apportate modifiche.
 
+## 21 dicembre 2026
+
+### ✨ Novità
+
+- Aggiunta l'[Analytics API](/api/reference/analytics_api/introduction), con gli stessi numeri delle schede Statistiche della dashboard. [GET /analytics/conversations](/api/reference/analytics_api/get_analytics_conversations) restituisce le conversazioni nuove, attive e chiuse e i messaggi ricevuti e inviati. [GET /analytics/performance](/api/reference/analytics_api/get_analytics_performance) restituisce il tempo di prima risposta, il tempo di risposta, il tempo di chiusura e il CSAT. Entrambi gli endpoint restituiscono i totali di un periodo, una serie temporale facoltativa per giorno, settimana o mese, e totali facoltativi per team o agente, o per canale nel caso delle conversazioni. L'Analytics API è disponibile con il piano Business Plus e durante la prova.
+
 ## 18 dicembre 2026
 
 ### ✨ Novità
