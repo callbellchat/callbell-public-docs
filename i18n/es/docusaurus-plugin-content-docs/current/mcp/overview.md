@@ -10,6 +10,7 @@ Conecta **Claude**, **ChatGPT** u otro asistente de IA a tu cuenta de Callbell y
 - "¿Qué contactos con la etiqueta `refund-request` están asignados al equipo de Soporte?"
 - "Añade una nota interna a este contacto con un resumen de la conversación."
 - "Envía nuestra plantilla aprobada `order_update` a este contacto."
+- "Reparte los chats abiertos sin asignar del equipo de Soporte entre sus agentes disponibles."
 - "¿Cuántos chats han entrado esta semana, por equipo? ¿Qué agente ha tardado más en responder?"
 
 ## Qué puede y qué no puede hacer el asistente
@@ -29,9 +30,9 @@ Al conectarte, eliges entre dos niveles de acceso: **Solo lectura** (por defecto
 | **Conversaciones** | Leer los mensajes de una conversación, incluidas las notas internas | ✅ | ✅ |
 | | Añadir una nota interna | ❌ | ✅ |
 | | Mover una conversación a otro equipo | ❌ | ✅ |
+| | Asignar una conversación a un usuario, o desasignarla | ❌ | ✅ |
 | | Cerrar una conversación | ❌ | ✅ |
 | | Reabrir una conversación | ❌ | ❌ |
-| | Asignar una conversación a un usuario, o desasignarla | ❌ | ❌ |
 | | Iniciar o detener el bot en una conversación | ❌ | ❌ |
 | | Ver o cambiar la etapa del embudo de una conversación | ❌ | ❌ |
 | **Mensajes** | Enviar un mensaje de texto de WhatsApp dentro de la ventana de atención al cliente de 24 horas | ❌ | ✅ |
@@ -43,7 +44,7 @@ Al conectarte, eliges entre dos niveles de acceso: **Solo lectura** (por defecto
 | | Eliminar un mensaje | ❌ | ❌ |
 | **Métricas** | Ver el volumen de conversaciones, los tiempos de respuesta, el tiempo de cierre y el CSAT de un periodo, por equipo, canal o agente | ✅ | ✅ |
 | **Cuenta** | Ver tus canales, equipos y plantillas de WhatsApp | ✅ | ✅ |
-| | Ver los miembros de un equipo | ❌ | ❌ |
+| | Ver los miembros de un equipo y su disponibilidad | ✅ | ✅ |
 | | Crear o editar canales, equipos o plantillas | ❌ | ❌ |
 | | Cambiar la disponibilidad o el estado personalizado de un usuario | ❌ | ❌ |
 

@@ -93,12 +93,13 @@ Estas son las acciones que el asistente puede realizar en Callbell:
 | `list_messages` | Lectura | Lee la conversación de un contacto como una transcripción que indica quién envió cada mensaje, incluidas las notas internas. Cada llamada lee hasta 100 mensajes, empezando por los más recientes. |
 | `list_channels` | Lectura | Lista los canales conectados (WhatsApp, Instagram, Facebook Messenger y Telegram). |
 | `list_teams` | Lectura | Lista los equipos de la cuenta. |
+| `list_team_members` | Lectura | Lista los miembros de un equipo con su nombre, correo electrónico y disponibilidad, opcionalmente solo los disponibles o solo los ausentes. `find_contacts`, `update_contact` y `get_analytics` identifican a los miembros del equipo por su correo electrónico. |
 | `list_tags` | Lectura | Lista los nombres de las etiquetas de la cuenta. `find_contacts` y `update_contact` solo aceptan estos nombres exactos. |
 | `list_custom_fields` | Lectura | Lista los campos personalizados de la cuenta, con el tipo de cada campo y, para los campos desplegables y de casilla de verificación, las opciones permitidas. |
 | `list_templates` | Lectura | Lista las plantillas de WhatsApp y su estado de aprobación. |
 | `get_analytics` | Lectura | Obtiene las estadísticas de un periodo, con los mismos números que las pestañas de Métricas del panel: conversaciones nuevas, activas y cerradas, mensajes recibidos y enviados, tiempo de primera respuesta, tiempo de respuesta, tiempo de cierre y CSAT, en total o por equipo, canal o agente. Consulta la [Analytics API](/api/reference/analytics_api/introduction) para las definiciones. |
 | `send_message` | Escritura | Envía un mensaje de WhatsApp a un contacto existente. Fuera de la ventana de atención al cliente de 24 horas, solo se pueden enviar plantillas aprobadas. |
-| `update_contact` | Escritura | Cambia el nombre de un contacto, añade o quita etiquetas, rellena campos personalizados o mueve la conversación a otro equipo. |
+| `update_contact` | Escritura | Cambia el nombre de un contacto, añade o quita etiquetas, rellena campos personalizados, mueve la conversación a otro equipo, o la asigna a un miembro del equipo o la desasigna. |
 | `add_note` | Escritura | Añade una nota interna a una conversación. Las notas solo las ve tu equipo, nunca el contacto. |
 | `close_conversation` | Escritura | Cierra la conversación de un contacto. |
 | `report_unsupported_request` | Lectura | Informa a Callbell de una solicitud que las demás herramientas no pueden hacer, o solo pueden hacer en parte, para que Callbell pueda mejorarlas. Envía la solicitud del usuario y una breve descripción de lo que falta, y no cambia nada en la cuenta. |

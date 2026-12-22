@@ -10,6 +10,7 @@ Collega **Claude**, **ChatGPT** o un altro assistente di IA al tuo account Callb
 - "Quali contatti con il tag `refund-request` sono assegnati al team Supporto?"
 - "Aggiungi una nota interna a questo contatto con un riepilogo della conversazione."
 - "Invia il nostro modello approvato `order_update` a questo contatto."
+- "Distribuisci le chat aperte non assegnate del team Supporto tra i suoi agenti disponibili."
 - "Quante chat sono arrivate questa settimana, per team? Quale agente è stato il più lento a rispondere?"
 
 ## Cosa può e non può fare l'assistente
@@ -29,9 +30,9 @@ Al momento della connessione, scegli tra due livelli di accesso: **Sola lettura*
 | **Conversazioni** | Leggere i messaggi di una conversazione, note interne comprese | ✅ | ✅ |
 | | Aggiungere una nota interna | ❌ | ✅ |
 | | Spostare una conversazione su un altro team | ❌ | ✅ |
+| | Assegnare una conversazione a un utente, o rimuovere l'assegnazione | ❌ | ✅ |
 | | Chiudere una conversazione | ❌ | ✅ |
 | | Riaprire una conversazione | ❌ | ❌ |
-| | Assegnare una conversazione a un utente, o rimuovere l'assegnazione | ❌ | ❌ |
 | | Avviare o fermare il bot in una conversazione | ❌ | ❌ |
 | | Vedere o cambiare la fase del funnel di una conversazione | ❌ | ❌ |
 | **Messaggi** | Inviare un messaggio di testo WhatsApp entro la finestra di assistenza clienti di 24 ore | ❌ | ✅ |
@@ -43,7 +44,7 @@ Al momento della connessione, scegli tra due livelli di accesso: **Sola lettura*
 | | Eliminare un messaggio | ❌ | ❌ |
 | **Statistiche** | Vedere il volume di conversazioni, i tempi di risposta, il tempo di chiusura e il CSAT di un periodo, per team, canale o agente | ✅ | ✅ |
 | **Account** | Vedere i tuoi canali, team e modelli WhatsApp | ✅ | ✅ |
-| | Vedere i membri di un team | ❌ | ❌ |
+| | Vedere i membri di un team e la loro disponibilità | ✅ | ✅ |
 | | Creare o modificare canali, team o modelli | ❌ | ❌ |
 | | Cambiare la disponibilità o lo stato personalizzato di un utente | ❌ | ❌ |
 

@@ -10,6 +10,7 @@ Conecte o **Claude**, o **ChatGPT** ou outro assistente de IA à sua conta Callb
 - "Quais contatos com a etiqueta `refund-request` estão atribuídos à equipe de Suporte?"
 - "Adicione uma nota interna a este contato com um resumo da conversa."
 - "Envie nosso modelo aprovado `order_update` para este contato."
+- "Distribua os chats abertos não atribuídos da equipe de Suporte entre os seus agentes disponíveis."
 - "Quantos chats chegaram esta semana, por equipe? Qual agente demorou mais para responder?"
 
 ## O que o assistente pode e não pode fazer
@@ -29,9 +30,9 @@ Ao se conectar, você escolhe entre dois níveis de acesso: **Somente leitura** 
 | **Conversas** | Ler as mensagens de uma conversa, incluindo as notas internas | ✅ | ✅ |
 | | Adicionar uma nota interna | ❌ | ✅ |
 | | Mover uma conversa para outra equipe | ❌ | ✅ |
+| | Atribuir uma conversa a um usuário, ou remover a atribuição | ❌ | ✅ |
 | | Fechar uma conversa | ❌ | ✅ |
 | | Reabrir uma conversa | ❌ | ❌ |
-| | Atribuir uma conversa a um usuário, ou remover a atribuição | ❌ | ❌ |
 | | Iniciar ou parar o bot em uma conversa | ❌ | ❌ |
 | | Ver ou mudar a etapa do funil de uma conversa | ❌ | ❌ |
 | **Mensagens** | Enviar uma mensagem de texto do WhatsApp dentro da janela de atendimento de 24 horas | ❌ | ✅ |
@@ -43,7 +44,7 @@ Ao se conectar, você escolhe entre dois níveis de acesso: **Somente leitura** 
 | | Excluir uma mensagem | ❌ | ❌ |
 | **Métricas** | Ver o volume de conversas, os tempos de resposta, o tempo de fechamento e o CSAT de um período, por equipe, canal ou agente | ✅ | ✅ |
 | **Conta** | Ver seus canais, equipes e modelos do WhatsApp | ✅ | ✅ |
-| | Ver os membros de uma equipe | ❌ | ❌ |
+| | Ver os membros de uma equipe e a disponibilidade deles | ✅ | ✅ |
 | | Criar ou editar canais, equipes ou modelos | ❌ | ❌ |
 | | Mudar a disponibilidade ou o status personalizado de um usuário | ❌ | ❌ |
 
