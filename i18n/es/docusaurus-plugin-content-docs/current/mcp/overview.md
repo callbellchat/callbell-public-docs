@@ -59,6 +59,8 @@ El asistente trabaja con toda la cuenta de Callbell: puede ver todos los contact
 
 Al conectarte, también puedes marcar **Permitir que ... gestione bots**, con cualquiera de los dos niveles de acceso. El asistente puede entonces leer tus bots y automatizaciones y preparar cambios en ellos en un borrador. Nada cambia en un bot hasta que lo abres en Callbell y publicas el borrador: consulta [Editar bots con un asistente de IA](./edit_bots.md).
 
+Si conectaste la aplicación antes de que existiera el acceso a los bots, o sin marcar esta casilla, desconéctala y vuelve a conectarla para obtener el acceso a los bots (consulta [Gestionar las conexiones](./manage_connections.md)).
+
 ## Qué necesitas
 
 - Una aplicación de IA que admita conectores personalizados, como Claude o ChatGPT.

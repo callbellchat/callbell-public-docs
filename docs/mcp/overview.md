@@ -59,6 +59,8 @@ The assistant works with the whole Callbell account: it can see all contacts and
 
 When you connect, you can also tick **Allow ... to manage bots**, with either level of access. The assistant can then read your bots and automations and prepare changes to them in a draft. Nothing changes on a bot until you open it in Callbell and publish the draft: see [Edit bots with an AI assistant](./edit_bots.md).
 
+If you connected the app before bot access existed, or without ticking this box, disconnect it and connect it again to get bot access (see [Manage connections](./manage_connections.md)).
+
 ## What you need
 
 - An AI app that supports custom connectors, such as Claude or ChatGPT.
