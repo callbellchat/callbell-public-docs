@@ -12,6 +12,7 @@ Connectez **Claude**, **ChatGPT** ou un autre assistant d'IA à votre compte Cal
 - « Envoie notre modèle approuvé `order_update` à ce contact. »
 - « Répartis les chats ouverts non assignés de l'équipe Support entre ses agents disponibles. »
 - « Combien de chats sont arrivés cette semaine, par équipe ? Quel agent a été le plus lent à répondre ? »
+- « Dans le bot de bienvenue, demande le numéro de commande avant d'assigner le chat à l'équipe Support. »
 
 ## Ce que l'assistant peut et ne peut pas faire
 
@@ -53,6 +54,10 @@ Pour les actions marquées ❌ dans les deux colonnes, utilisez directement Call
 :::caution
 L'assistant travaille sur tout le compte Callbell : il peut voir tous les contacts et toutes les conversations, pas seulement ceux qui vous sont assignés. Ne connectez que des applications de confiance, et gardez un accès en lecture seule quand l'assistant n'a rien à modifier.
 :::
+
+### Bots
+
+Au moment de la connexion, vous pouvez aussi cocher **Autoriser ... à gérer les bots**, avec l'un ou l'autre niveau d'accès. L'assistant peut alors lire vos bots et vos automatisations et y préparer des modifications dans un brouillon. Rien ne change sur un bot tant que vous ne l'avez pas ouvert dans Callbell pour publier le brouillon : consultez [Modifier des bots avec un assistant d'IA](./edit_bots.md).
 
 ## Ce qu'il vous faut
 

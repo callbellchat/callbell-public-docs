@@ -68,7 +68,8 @@ Depois, os membros encontram o **Callbell** (com a etiqueta **Custom**) em **Cus
 2. O Claude abre o Callbell. Entre com o seu usuário do Callbell, se ainda não estiver conectado.
 3. Revise o pedido de acesso:
     1. Marque **Permitir que Claude faça alterações** somente se quiser que o Claude envie mensagens, atualize contatos, adicione notas e feche conversas. Deixe desmarcado para um acesso somente leitura.
-    2. Clique em **Permitir**.
+    2. Marque **Permitir que Claude gerencie bots** somente se quiser que o Claude leia seus bots e prepare alterações em um rascunho que você mesmo publica (consulte [Editar bots com um assistente de IA](./edit_bots.md)).
+    3. Clique em **Permitir**.
 
 <div class="text--center">
     <img src={callbellConsent} alt="Página de consentimento do Callbell com a caixa para permitir alterações e o botão Permitir" width={800} />

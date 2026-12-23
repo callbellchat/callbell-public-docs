@@ -58,7 +58,8 @@ Watch the step-by-step video, or follow the steps below.
 2. ChatGPT opens Callbell. Log in with your Callbell user if you are not logged in already.
 3. Review the access request:
     1. Tick **Allow ChatGPT to make changes** only if you want ChatGPT to send messages, update contacts, add notes and close conversations. Leave it unticked for read-only access.
-    2. Click **Allow**.
+    2. Tick **Allow ChatGPT to manage bots** only if you want ChatGPT to read your bots and prepare changes to them in a draft that you publish yourself (see [Edit bots with an AI assistant](./edit_bots.md)).
+    3. Click **Allow**.
 
 <div class="text--center">
     <img src={chatgptConsent} alt="Callbell consent page with the Allow ChatGPT to make changes checkbox and the Allow button" width={800} />

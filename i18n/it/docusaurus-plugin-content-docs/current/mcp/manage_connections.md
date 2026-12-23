@@ -24,7 +24,7 @@ Ogni riga è una connessione:
 | **Applicazione** | L'app di IA, ad esempio Claude o ChatGPT. |
 | **Connessa da** | L'utente Callbell che ha approvato la connessione. |
 | **Connessa il** | Quando è stata approvata la connessione. |
-| **Permessi** | **Lettura**, oppure **Lettura** e **Scrittura** se l'utente ha consentito all'app di apportare modifiche. |
+| **Permessi** | **Lettura**, più **Scrittura** se l'utente ha consentito all'app di apportare modifiche, e **Bot** se le ha consentito di gestire i bot. |
 | **Usato l'ultima volta** | L'ultima volta che l'app ha chiamato Callbell. |
 
 Tutti gli utenti con accesso alle impostazioni vedono tutte le connessioni dell'account, comprese quelle dei colleghi.
@@ -38,7 +38,7 @@ L'app perde subito l'accesso all'account. Viene rimossa solo quella connessione:
 Per usare di nuovo Callbell da quell'app, connettila di nuovo dall'app (ad esempio con **Connect** sul connettore Callbell in Claude).
 
 :::tip
-Disconnetti e riconnetti un'app per passare la sua connessione da sola lettura a lettura e scrittura, o viceversa.
+Disconnetti e riconnetti un'app per passare la sua connessione da sola lettura a lettura e scrittura, o viceversa, oppure per aggiungere o togliere l'accesso ai bot.
 :::
 
 ## Risoluzione dei problemi
@@ -50,5 +50,6 @@ Disconnetti e riconnetti un'app per passare la sua connessione da sola lettura a
 | "Completa la configurazione del tuo account Callbell prima di connettere un'app." | Completa la configurazione del tuo account in Callbell, poi riprova. |
 | "Questa azione è temporaneamente bloccata sul tuo utente per motivi di sicurezza." | Contatta il nostro team di supporto. |
 | L'assistente può leggere i tuoi dati ma non può inviare messaggi né modificare nulla. | La connessione ha solo il permesso **Lettura**. Disconnettila e riconnettila selezionando **Consenti a ... di apportare modifiche**. |
+| L'assistente non può vedere né modificare i tuoi bot. | La connessione non ha il permesso **Bot**. Disconnettila e riconnettila selezionando **Consenti a ... di gestire i bot**. Il tuo utente Callbell deve anche avere accesso ai bot. |
 | L'assistente dice che ci sono troppe richieste. | Ogni connessione ha un limite di richieste. Attendi un minuto e riprova. |
 | L'app ha smesso di funzionare dopo una disconnessione. | Riconnetti l'app dalle impostazioni del suo connettore. |

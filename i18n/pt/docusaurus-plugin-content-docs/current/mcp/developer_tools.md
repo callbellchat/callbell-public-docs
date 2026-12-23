@@ -75,7 +75,7 @@ O cliente encontra sozinho as configurações de login. Para referência, estes 
 | Metadados do servidor de autorização | `https://dash.callbell.eu/.well-known/oauth-authorization-server` |
 | Registro do cliente | Registro dinâmico em `https://dash.callbell.eu/oauth/register` |
 | Tipo de concessão | Código de autorização com PKCE (`S256`), com tokens de atualização |
-| Scopes | `read`, `write` |
+| Scopes | `read`, `write`, `bots` |
 | URIs de redirecionamento | Qualquer URL `https`, ou `http` em `localhost` ou um endereço de loopback para clientes desktop e de linha de comando |
 
 :::note
@@ -102,10 +102,21 @@ Estas são as ações que o assistente pode realizar no Callbell:
 | `update_contact` | Escrita | Renomeia um contato, adiciona ou remove etiquetas, preenche campos personalizados, move a conversa para outra equipe, ou a atribui a um membro da equipe ou remove a atribuição. |
 | `add_note` | Escrita | Adiciona uma nota interna a uma conversa. As notas são visíveis só para a sua equipe, nunca para o contato. |
 | `close_conversation` | Escrita | Fecha a conversa de um contato. |
+| `list_bots` | Bots | Lista os bots e as automações da conta, com o nome, se estão ativados e se você já tem um rascunho deles. |
+| `get_bot_guide` | Bots | Lê o guia dos bots do Callbell: como se escrevem as etapas (as ações do editor de bots), as variáveis e as condições, e os IDs das etiquetas, equipes, campos personalizados e usuários da conta a que as etapas se referem. |
+| `get_bot_draft` | Bots | Lê um bot: o seu rascunho, ou a versão publicada se você não tiver rascunho, com os erros que impedem a publicação. As credenciais ficam ocultas (consulte [Credenciais](./edit_bots.md#credentials)). |
+| `upsert_bot_steps` | Bots | Adiciona etapas ao seu rascunho de um bot, ou substitui etapas existentes. |
+| `delete_bot_steps` | Bots | Exclui etapas do seu rascunho de um bot, como faz o editor de bots. |
+| `set_bot_variables` | Bots | Adiciona, substitui ou exclui variáveis no seu rascunho de um bot. |
+| `replace_bot_draft` | Bots | Substitui todo o seu rascunho de um bot, para refazê-lo do zero ou mudar a maior parte dele. |
 | `report_unsupported_request` | Leitura | Informa à Callbell uma solicitação que as outras ferramentas não conseguem atender, ou só conseguem em parte, para que a Callbell possa melhorá-las. Envia a solicitação do usuário e uma breve descrição do que falta, e não altera nada na conta. |
 
 :::note
 O assistente só pode escrever para contatos que já existem no Callbell: ele não pode iniciar uma conversa com um número novo. Modelos de autenticação (códigos de uso único) não podem ser enviados por um aplicativo de IA.
+:::
+
+:::note
+As ferramentas de bots só alteram o seu rascunho de um bot, nunca o bot publicado: consulte [Editar bots com um assistente de IA](./edit_bots.md).
 :::
 
 ## Encontrar conversas {#finding-conversations}

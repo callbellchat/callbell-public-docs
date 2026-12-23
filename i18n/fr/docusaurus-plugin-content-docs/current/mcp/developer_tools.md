@@ -75,7 +75,7 @@ Le client trouve les paramètres de connexion tout seul. Pour référence, voici
 | Métadonnées du serveur d'autorisation | `https://dash.callbell.eu/.well-known/oauth-authorization-server` |
 | Enregistrement du client | Enregistrement dynamique sur `https://dash.callbell.eu/oauth/register` |
 | Type d'autorisation | Code d'autorisation avec PKCE (`S256`), avec jetons de rafraîchissement |
-| Scopes | `read`, `write` |
+| Scopes | `read`, `write`, `bots` |
 | URI de redirection | N'importe quelle URL `https`, ou `http` sur `localhost` ou une adresse de bouclage pour les clients de bureau et en ligne de commande |
 
 :::note
@@ -102,10 +102,21 @@ Voici les actions que l'assistant peut effectuer dans Callbell :
 | `update_contact` | Écriture | Renomme un contact, ajoute ou retire des étiquettes, remplit des champs personnalisés, transfère la conversation à une autre équipe, ou l'attribue à un membre de l'équipe ou annule l'attribution. |
 | `add_note` | Écriture | Ajoute une note interne à une conversation. Les notes ne sont visibles que par votre équipe, jamais par le contact. |
 | `close_conversation` | Écriture | Ferme la conversation d'un contact. |
+| `list_bots` | Bots | Liste les bots et les automatisations du compte, avec leur nom, s'ils sont activés et si vous en avez déjà un brouillon. |
+| `get_bot_guide` | Bots | Lit le guide des bots Callbell : comment s'écrivent les étapes (les actions de l'éditeur de bots), les variables et les conditions, et les ID des étiquettes, équipes, champs personnalisés et utilisateurs du compte auxquels les étapes font référence. |
+| `get_bot_draft` | Bots | Lit un bot : votre brouillon, ou sa version publiée si vous n'avez pas de brouillon, avec les erreurs qui empêchent de le publier. Les identifiants d'accès sont masqués (voir [Identifiants d'accès](./edit_bots.md#credentials)). |
+| `upsert_bot_steps` | Bots | Ajoute des étapes à votre brouillon d'un bot, ou remplace des étapes existantes. |
+| `delete_bot_steps` | Bots | Supprime des étapes de votre brouillon d'un bot, comme le fait l'éditeur de bots. |
+| `set_bot_variables` | Bots | Ajoute, remplace ou supprime des variables dans votre brouillon d'un bot. |
+| `replace_bot_draft` | Bots | Remplace tout votre brouillon d'un bot, pour le refaire de zéro ou en changer la plus grande partie. |
 | `report_unsupported_request` | Lecture | Signale à Callbell une demande que les autres outils ne peuvent pas traiter, ou seulement en partie, afin que Callbell puisse les améliorer. Il envoie la demande de l'utilisateur et une courte description de ce qui manque, et ne modifie rien dans le compte. |
 
 :::note
 L'assistant ne peut écrire qu'aux contacts qui existent déjà dans Callbell : il ne peut pas démarrer une conversation avec un nouveau numéro. Les modèles d'authentification (codes à usage unique) ne peuvent pas être envoyés depuis une application d'IA.
+:::
+
+:::note
+Les outils de bots ne modifient que votre brouillon d'un bot, jamais le bot publié : consultez [Modifier des bots avec un assistant d'IA](./edit_bots.md).
 :::
 
 ## Trouver des conversations {#finding-conversations}

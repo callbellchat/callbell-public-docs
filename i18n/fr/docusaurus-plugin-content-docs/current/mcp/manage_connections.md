@@ -24,7 +24,7 @@ Chaque ligne correspond à une connexion :
 | **Application** | L'application d'IA, par exemple Claude ou ChatGPT. |
 | **Connectée par** | L'utilisateur Callbell qui a approuvé la connexion. |
 | **Connectée le** | La date à laquelle la connexion a été approuvée. |
-| **Permissions** | **Lecture**, ou **Lecture** et **Écriture** si l'utilisateur a autorisé l'application à effectuer des modifications. |
+| **Permissions** | **Lecture**, plus **Écriture** si l'utilisateur a autorisé l'application à effectuer des modifications, et **Bots** s'il l'a autorisée à gérer les bots. |
 | **Dernière utilisation** | La dernière fois que l'application a appelé Callbell. |
 
 Tous les utilisateurs ayant accès aux paramètres voient toutes les connexions du compte, y compris celles de leurs collègues.
@@ -38,7 +38,7 @@ L'application perd immédiatement l'accès au compte. Seule cette connexion est 
 Pour utiliser à nouveau Callbell depuis cette application, reconnectez-la depuis l'application (par exemple avec **Connect** sur le connecteur Callbell dans Claude).
 
 :::tip
-Déconnectez puis reconnectez une application pour faire passer sa connexion de la lecture seule à la lecture et l'écriture, ou l'inverse.
+Déconnectez puis reconnectez une application pour faire passer sa connexion de la lecture seule à la lecture et l'écriture, ou l'inverse, ou pour ajouter ou retirer l'accès aux bots.
 :::
 
 ## Dépannage
@@ -50,5 +50,6 @@ Déconnectez puis reconnectez une application pour faire passer sa connexion de 
 | « Terminez la configuration de votre compte Callbell avant de connecter une application. » | Terminez la configuration de votre compte dans Callbell, puis réessayez. |
 | « Cette action est temporairement bloquée sur votre utilisateur pour des raisons de sécurité. » | Contactez notre équipe support. |
 | L'assistant peut lire vos données mais ne peut pas envoyer de messages ni rien modifier. | La connexion n'a que la permission **Lecture**. Déconnectez-la et reconnectez-la en cochant **Autoriser ... à effectuer des modifications**. |
+| L'assistant ne peut ni voir ni modifier vos bots. | La connexion n'a pas la permission **Bots**. Déconnectez-la et reconnectez-la en cochant **Autoriser ... à gérer les bots**. Votre utilisateur Callbell doit aussi avoir accès aux bots. |
 | L'assistant indique qu'il y a trop de requêtes. | Chaque connexion a une limite de requêtes. Attendez une minute et réessayez. |
 | L'application ne fonctionne plus après une déconnexion. | Reconnectez l'application depuis les paramètres de son connecteur. |

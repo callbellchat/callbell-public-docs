@@ -12,6 +12,7 @@ Connect **Claude**, **ChatGPT** or another AI assistant to your Callbell account
 - "Send our approved `order_update` template to this contact."
 - "Split the unassigned open chats of the Support team among its available agents."
 - "How many chats came in this week, by team? Which agent was slowest to reply?"
+- "In the welcome bot, ask for the order number before assigning the chat to the Support team."
 
 ## What the assistant can and can't do
 
@@ -53,6 +54,10 @@ For the actions marked ❌ in both columns, use Callbell directly. To change the
 :::caution
 The assistant works with the whole Callbell account: it can see all contacts and conversations, not only the ones assigned to you. Only connect apps you trust, and keep read-only access when the assistant doesn't need to change anything.
 :::
+
+### Bots
+
+When you connect, you can also tick **Allow ... to manage bots**, with either level of access. The assistant can then read your bots and automations and prepare changes to them in a draft. Nothing changes on a bot until you open it in Callbell and publish the draft: see [Edit bots with an AI assistant](./edit_bots.md).
 
 ## What you need
 
