@@ -12,6 +12,7 @@ Collega **Claude**, **ChatGPT** o un altro assistente di IA al tuo account Callb
 - "Invia il nostro modello approvato `order_update` a questo contatto."
 - "Distribuisci le chat aperte non assegnate del team Supporto tra i suoi agenti disponibili."
 - "Quante chat sono arrivate questa settimana, per team? Quale agente è stato il più lento a rispondere?"
+- "Nel bot di benvenuto, chiedi il numero d'ordine prima di assegnare la chat al team Supporto."
 
 ## Cosa può e non può fare l'assistente
 
@@ -53,6 +54,12 @@ Per le azioni segnate con ❌ in entrambe le colonne, usa direttamente Callbell.
 :::caution
 L'assistente lavora su tutto l'account Callbell: può vedere tutti i contatti e tutte le conversazioni, non solo quelli assegnati a te. Connetti solo app di cui ti fidi e mantieni l'accesso in sola lettura quando l'assistente non deve modificare nulla.
 :::
+
+### Bot
+
+Al momento della connessione, puoi anche selezionare **Consenti a ... di gestire i bot**, con entrambi i livelli di accesso. L'assistente può allora leggere i tuoi bot e le tue automazioni e preparare delle modifiche in una bozza. Nulla cambia in un bot finché non lo apri in Callbell e pubblichi la bozza: consulta [Modificare i bot con un assistente di IA](./edit_bots.md).
+
+Se hai collegato l'app prima che esistesse l'accesso ai bot, o senza selezionare questa casella, disconnettila e riconnettila per ottenere l'accesso ai bot (vedi [Gestire le connessioni](./manage_connections.md)).
 
 ## Cosa ti serve
 

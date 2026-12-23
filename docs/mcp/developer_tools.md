@@ -75,7 +75,7 @@ The client finds the sign-in settings by itself. For reference, here are the tec
 | Authorization server metadata | `https://dash.callbell.eu/.well-known/oauth-authorization-server` |
 | Client registration | Dynamic client registration at `https://dash.callbell.eu/oauth/register` |
 | Grant type | Authorization code with PKCE (`S256`), with refresh tokens |
-| Scopes | `read`, `write` |
+| Scopes | `read`, `write`, `bots` |
 | Redirect URIs | Any `https` URL, or `http` on `localhost` or a loopback address for desktop and command line clients |
 
 :::note
@@ -102,10 +102,21 @@ These are the actions the assistant can perform in Callbell:
 | `update_contact` | Write | Renames a contact, adds or removes tags, fills custom fields, moves the conversation to another team, or assigns it to a team member or unassigns it. |
 | `add_note` | Write | Adds an internal note to a conversation. Notes are visible to your team only, never to the contact. |
 | `close_conversation` | Write | Closes a contact's conversation. |
+| `list_bots` | Bots | Lists the account's bots and automations, with their name, whether they are enabled and whether you already have a draft of them. |
+| `get_bot_guide` | Bots | Reads the guide to Callbell bots: how steps (the actions of the bot editor), variables and conditions are written, and the ids of the account's tags, teams, custom fields and users that steps refer to. |
+| `get_bot_draft` | Bots | Reads a bot: your draft of it, or its published version when you have no draft, with the errors that block publishing it. Credentials are hidden (see [Credentials](./edit_bots.md#credentials)). |
+| `upsert_bot_steps` | Bots | Adds steps to your draft of a bot, or replaces existing ones. |
+| `delete_bot_steps` | Bots | Deletes steps from your draft of a bot, the way the bot editor does. |
+| `set_bot_variables` | Bots | Adds, replaces or deletes variables in your draft of a bot. |
+| `replace_bot_draft` | Bots | Replaces your whole draft of a bot, to rebuild it from scratch or rework most of it. |
 | `report_unsupported_request` | Read | Tells Callbell about a request that the other tools cannot do, or can do only in part, so that Callbell can improve them. It sends the user's request and a short description of what is missing, and changes nothing in the account. |
 
 :::note
 The assistant can only message contacts that already exist in Callbell: it cannot start a conversation with a new phone number. Authentication templates (one-time codes) cannot be sent from an AI app.
+:::
+
+:::note
+The bot tools only change your draft of a bot, never the published bot: see [Edit bots with an AI assistant](./edit_bots.md).
 :::
 
 ## Finding conversations {#finding-conversations}

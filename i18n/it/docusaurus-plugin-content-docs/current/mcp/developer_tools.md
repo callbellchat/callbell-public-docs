@@ -75,7 +75,7 @@ Il client trova da solo le impostazioni di accesso. Come riferimento, ecco i det
 | Metadati del server di autorizzazione | `https://dash.callbell.eu/.well-known/oauth-authorization-server` |
 | Registrazione del client | Registrazione dinamica su `https://dash.callbell.eu/oauth/register` |
 | Tipo di concessione | Codice di autorizzazione con PKCE (`S256`), con token di aggiornamento |
-| Scope | `read`, `write` |
+| Scope | `read`, `write`, `bots` |
 | URI di reindirizzamento | Qualsiasi URL `https`, oppure `http` su `localhost` o un indirizzo di loopback per i client desktop e da riga di comando |
 
 :::note
@@ -102,10 +102,21 @@ Queste sono le azioni che l'assistente può eseguire in Callbell:
 | `update_contact` | Scrittura | Rinomina un contatto, aggiunge o rimuove tag, compila campi personalizzati, sposta la conversazione su un altro team, oppure l'assegna a un membro del team o ne rimuove l'assegnazione. |
 | `add_note` | Scrittura | Aggiunge una nota interna a una conversazione. Le note sono visibili solo al tuo team, mai al contatto. |
 | `close_conversation` | Scrittura | Chiude la conversazione di un contatto. |
+| `list_bots` | Bot | Elenca i bot e le automazioni dell'account, con il loro nome, se sono abilitati e se ne hai già una bozza. |
+| `get_bot_guide` | Bot | Legge la guida ai bot di Callbell: come si scrivono i passaggi (le azioni dell'editor dei bot), le variabili e le condizioni, e gli ID dei tag, dei team, dei campi personalizzati e degli utenti dell'account a cui i passaggi fanno riferimento. |
+| `get_bot_draft` | Bot | Legge un bot: la tua bozza, o la sua versione pubblicata se non hai una bozza, con gli errori che ne impediscono la pubblicazione. Le credenziali sono nascoste (vedi [Credenziali](./edit_bots.md#credentials)). |
+| `upsert_bot_steps` | Bot | Aggiunge passaggi alla tua bozza di un bot, o sostituisce passaggi esistenti. |
+| `delete_bot_steps` | Bot | Elimina passaggi dalla tua bozza di un bot, come fa l'editor dei bot. |
+| `set_bot_variables` | Bot | Aggiunge, sostituisce o elimina variabili nella tua bozza di un bot. |
+| `replace_bot_draft` | Bot | Sostituisce tutta la tua bozza di un bot, per rifarlo da zero o cambiarne la maggior parte. |
 | `report_unsupported_request` | Lettura | Segnala a Callbell una richiesta che gli altri strumenti non possono gestire, o possono gestire solo in parte, così che Callbell possa migliorarli. Invia la richiesta dell'utente e una breve descrizione di ciò che manca, e non modifica nulla nell'account. |
 
 :::note
 L'assistente può scrivere solo ai contatti che esistono già in Callbell: non può avviare una conversazione con un nuovo numero. I modelli di autenticazione (codici monouso) non possono essere inviati da un'app di IA.
+:::
+
+:::note
+Gli strumenti dei bot modificano solo la tua bozza di un bot, mai il bot pubblicato: consulta [Modificare i bot con un assistente di IA](./edit_bots.md).
 :::
 
 ## Trovare le conversazioni {#finding-conversations}

@@ -75,7 +75,7 @@ El cliente encuentra solo los ajustes de inicio de sesión. Como referencia, est
 | Metadatos del servidor de autorización | `https://dash.callbell.eu/.well-known/oauth-authorization-server` |
 | Registro del cliente | Registro dinámico en `https://dash.callbell.eu/oauth/register` |
 | Tipo de concesión | Código de autorización con PKCE (`S256`), con tokens de actualización |
-| Scopes | `read`, `write` |
+| Scopes | `read`, `write`, `bots` |
 | URI de redirección | Cualquier URL `https`, o `http` en `localhost` o una dirección de loopback para clientes de escritorio y de línea de comandos |
 
 :::note
@@ -102,10 +102,21 @@ Estas son las acciones que el asistente puede realizar en Callbell:
 | `update_contact` | Escritura | Cambia el nombre de un contacto, añade o quita etiquetas, rellena campos personalizados, mueve la conversación a otro equipo, o la asigna a un miembro del equipo o la desasigna. |
 | `add_note` | Escritura | Añade una nota interna a una conversación. Las notas solo las ve tu equipo, nunca el contacto. |
 | `close_conversation` | Escritura | Cierra la conversación de un contacto. |
+| `list_bots` | Bots | Lista los bots y las automatizaciones de la cuenta, con su nombre, si están activados y si ya tienes un borrador de ellos. |
+| `get_bot_guide` | Bots | Lee la guía de los bots de Callbell: cómo se escriben los pasos (las acciones del editor de bots), las variables y las condiciones, y los identificadores de las etiquetas, los equipos, los campos personalizados y los usuarios de la cuenta a los que se refieren los pasos. |
+| `get_bot_draft` | Bots | Lee un bot: tu borrador, o su versión publicada si no tienes borrador, con los errores que impiden publicarlo. Las credenciales están ocultas (consulta [Credenciales](./edit_bots.md#credentials)). |
+| `upsert_bot_steps` | Bots | Añade pasos a tu borrador de un bot, o sustituye pasos existentes. |
+| `delete_bot_steps` | Bots | Elimina pasos de tu borrador de un bot, como lo hace el editor de bots. |
+| `set_bot_variables` | Bots | Añade, sustituye o elimina variables en tu borrador de un bot. |
+| `replace_bot_draft` | Bots | Sustituye todo tu borrador de un bot, para rehacerlo desde cero o cambiar la mayor parte. |
 | `report_unsupported_request` | Lectura | Informa a Callbell de una solicitud que las demás herramientas no pueden hacer, o solo pueden hacer en parte, para que Callbell pueda mejorarlas. Envía la solicitud del usuario y una breve descripción de lo que falta, y no cambia nada en la cuenta. |
 
 :::note
 El asistente solo puede escribir a contactos que ya existen en Callbell: no puede iniciar una conversación con un número nuevo. Las plantillas de autenticación (códigos de un solo uso) no se pueden enviar desde una aplicación de IA.
+:::
+
+:::note
+Las herramientas de bots solo cambian tu borrador de un bot, nunca el bot publicado: consulta [Editar bots con un asistente de IA](./edit_bots.md).
 :::
 
 ## Buscar conversaciones {#finding-conversations}
